@@ -998,10 +998,14 @@ a {
   text-align: center;
   letter-spacing: .03em;
 }
-.closure-banner strong { color: #fff; font-weight: 600; margin-right: .3em; }
+.closure-banner strong { color: #fff; font-weight: 600; margin-right: .6em; }
 .closure-banner span { display: inline-block; }
-.closure-banner[hidden] { display: none; }
+.closure-banner p + p:not([hidden]) { margin-top: 2px; }
+.closure-banner p[hidden],
+.closure-banner[hidden],
+.closure-banner:not(:has(p:not([hidden]))) { display: none; }
 @media (max-width: 600px) {
-  .closure-banner { font-size: .78rem; padding: 8px 14px; }
+  .closure-banner { font-size: .74rem; padding: 7px 12px; line-height: 1.45; }
   .closure-banner strong { display: block; margin-right: 0; }
+  .closure-banner p + p:not([hidden]) { margin-top: 5px; }
 }
