@@ -656,7 +656,7 @@ const KLAVIER_EVENTS = [
     time: "OPEN 19:00 / START 19:30",
     charge: "¥3,500",
     description: "",
-    image: "",
+    image: "images/mx6c8mmu-s__21594115.jpg",
   },
   {
     month: 12,
